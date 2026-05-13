@@ -1,0 +1,10 @@
+tensorflow
+pandas
+matplotlib
+seaborn
+streamlit
+streamlit-option-menu
+streamlit-lottie
+ipykernel
+kaggle
+scikit-learn
